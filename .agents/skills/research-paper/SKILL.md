@@ -1,0 +1,14 @@
+---
+name: research-paper
+description: Draft, translate, and typeset concise, evidence-based AH3 research papers as Japanese and English PDFs, using the repository's VRChat papers as style references.
+---
+
+# Workflow
+
+1. Read the request, relevant existing papers, and original observation notes. Identify the scope, period, and central questions. Track the authors' substantive arguments and check revisions for omissions. Preserve their thesis and causal interpretations as attributed analysis with appropriate scope; do not substitute your own thesis or silently drop arguments for lack of independent verification. Flag substantive proposed departures to the user. Never invent samples, methods, measurements, or results.
+2. Check primary sources and relevant research. Record bibliographic details, URLs or DOIs, publication dates, and what each source actually supports. Disclose abstract-only or search-excerpt access; do not imply a full-text review. Technical features alone do not prove popularity or causation.
+3. Develop a central thesis from the authors' observations and connect each section to it through reasons, mechanisms, and implications. Draft connected, accessible academic prose: title, abstract, keywords, context and method, discussion, limitations, conclusion, and references. Combine sections where useful. Distinguish observations, established findings, interpretations, and forecasts. Consolidate shared limitations in the scope or limitations section. Keep specific qualifications where they change the interpretation, but do not replace analysis with repeated statements that evidence is insufficient or advice for future studies. Do not use technical documentation as a substitute for evidence of aesthetic preferences. Exclude substantive citations based only on unverified search excerpts.
+4. Translate faithfully into natural academic English or Japanese. Preserve the scope, qualifications, citations, author names, and affiliation across versions. Do not strengthen claims during translation.
+5. Typeset each version on A4 pages, letting content and readability determine its length. Use readable fonts, restrained numbered headings, consistent margins, and page numbers. Avoid a separate cover page. Use the authors specified for that paper and the affiliation `AH3 Tech & Research.` in the author block; set PDF author metadata to match. Do not assume a fixed author list.
+6. Save to the topic folder using a shared filename stem with `_jpn.pdf` and `_eng.pdf`. Retain editable sources and build instructions when creating or revising papers, if available. Keep unrelated files unchanged.
+7. Verify extracted text, then render and inspect every page for missing glyphs, clipping, awkward breaks, and legibility. Compare both versions for meaning and attribution. Report completed files and any material evidence limitations. Commit and push only when the user requests it.
